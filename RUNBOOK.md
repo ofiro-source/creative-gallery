@@ -61,7 +61,7 @@ card shows a placeholder; list it in the report.
    totalFiles, firstReady (ISO, +02:00), link.
 3. List: append new rows (above). New Playables rows and external videos appear automatically / via manual.json.
 4. Images for new cards (above).
-5. `python3 tools/build_month.py <key> "<Month YYYY>"`, then `python3 tools/prune_thumbs.py`.
+5. `python3 tools/build_month.py <key> "<Month YYYY>"`, then `python3 tools/prune_thumbs.py` and `python3 tools/stamp.py`.
    Check the counts it prints. If nothing changed, stop here and just report "no changes".
 6. Commit to `main` with a message like "Dec 21: +6 cards" and push. Update `src/state.json` (`lastRun`).
 7. Verify on the live site only: after ~60 s open `https://ofiro-source.github.io/creative-gallery/?r=<n>`, check the
