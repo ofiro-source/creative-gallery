@@ -115,7 +115,7 @@ def main(key, label):
     s = s.rstrip('\n') + f'\nwindow.PLAYABLES[{json.dumps(key)}] = {json.dumps(games, indent=2, ensure_ascii=False)};\n'
     open(pj, 'w', encoding='utf-8').write(s)
 
-    files = sum(t['totalFiles'] for t in out) + sum(g['versions'] for g in games)
+    files = sum(t['totalFiles'] for t in out) + sum(g['files'] for g in games)
     print(f'{label}: {len(out)} cards, {sum(t["concepts"] for t in out)} concepts + '
           f'{sum(g["versions"] for g in games)} playables ({len(games)} games); Files Delivered {files}')
     print(f'cards without image: {sum(1 for t in out if not t["thumb"] and not t["hidden"])}; '

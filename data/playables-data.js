@@ -428,7 +428,6 @@ window.PLAYABLES.nov.push(...[
     "thumb": ""
   }
 ]);
-
 window.PLAYABLES["dec"] = [
   {
     "game": "Lucky Apple",

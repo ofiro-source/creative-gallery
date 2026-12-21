@@ -19,7 +19,8 @@ join it with a tag) → banners → the rest. Social has no iterations. One card
   - A task already in an earlier month's data is never added again.
 - **Card weight = concepts** = Asana "Number of Files". More than one shows a red tag ("▶ N videos", "N designs").
 - **Files Delivered** = all files incl. sizes: the task's row count in the creatives list (Builder tab) when it is
-  there, otherwise Asana "Total Files to Design" (or concepts × sizes). Playables: versions only, no network exports.
+  there, otherwise Asana "Total Files to Design" (or concepts × sizes). Playables: every file, incl. the copy for
+  each ad network (decided by Ofir 2026-12-21; Hila counted versions only).
 - **Creative type**: Asana's. UA "Tweak" tasks the list files as Video count as Video Iteration.
 - **Playables Ad** exist only in the list; month = Creation Date; one card per game (tools/playables.py).
 - **External videos without an Asana task** (Wider, Milkshake/Aurio…): one card per brand in `src/<key>-manual.json`,

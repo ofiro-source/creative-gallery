@@ -57,7 +57,8 @@
       };
       cat.items.push(item); ua.items.push(item); model.items.push(item);
       ua.total += g.versions;
-      model.stats.files = (model.stats.files || 0) + g.versions;
+      // Files Delivered counts every playable file, incl. the copy exported for each ad network
+      model.stats.files = (model.stats.files || 0) + g.files;
     }
   };
 })();
