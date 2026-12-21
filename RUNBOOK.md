@@ -74,4 +74,4 @@ card shows a placeholder; list it in the report.
 - RP Christmas Plinko (1220166173661718) is in Yael Review; add it when it reaches Ready/Live.
 - Two Figma cards in November have no image (LS Landing Page with a Spin Wheel, LS Email Template Refresh).
 - Sep–Oct, Influencers: RP Generic video link (1Qz7w2rVwfTdti9Kg-EMZMv3jABtIhv1f) is broken and hidden; needs a new link.
-- November list has 10 playable games (413 files) not in the gallery; waiting for Ofir's decision.
+- November: 10 playable games (Thunder Wheel Spin … Zeus Up) added 2026-12-21 without images or Drive links.
