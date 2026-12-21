@@ -43,7 +43,8 @@
 
   // Playable ads (UA only, from the creatives list): one card per game, weight = playable versions
   const LIST_URL = 'https://docs.google.com/spreadsheets/d/1FSu7kpaOtbd-lgKm1_jshLseK_v-q9BiST6g3IEN9S4/edit?gid=438477462';
-  window.addPlayables = function (model, games) {
+  // allFiles: count every file incl. network exports (Ofir's months); Hila's months count versions only
+  window.addPlayables = function (model, games, allFiles) {
     const ua = model.depts.find(d => d.name === 'UA');
     if (!ua || !games || !games.length) return;
     for (const g of games) {
@@ -57,8 +58,7 @@
       };
       cat.items.push(item); ua.items.push(item); model.items.push(item);
       ua.total += g.versions;
-      // Files Delivered counts every playable file, incl. the copy exported for each ad network
-      model.stats.files = (model.stats.files || 0) + g.files;
+      model.stats.files = (model.stats.files || 0) + (allFiles ? g.files : g.versions);
     }
   };
 })();

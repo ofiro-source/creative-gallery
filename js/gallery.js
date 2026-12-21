@@ -16,7 +16,9 @@ const MONTHS = [
   { key: 'nov', label: 'Nov 2026', sub: 'Our work through November', model: window.buildMonth(window.NOV_TASKS || [], SEPOCT.brands) },
   { key: 'dec', label: 'Dec 2026 – so far', sub: 'Our work through December (so far)', model: window.buildMonth((window.MONTH_TASKS || {}).dec || [], SEPOCT.brands) }
 ];
-MONTHS.forEach(m => window.addPlayables(m.model, (window.PLAYABLES || {})[m.key]));
+// Sep–Oct and Nov stay exactly as Hila published them (playables = versions); from Dec every playable file counts
+const HILA_MONTHS = ['sep-oct', 'nov'];
+MONTHS.forEach(m => window.addPlayables(m.model, (window.PLAYABLES || {})[m.key], !HILA_MONTHS.includes(m.key)));
 // only two video categories: New Video Design and Video Iteration. Every other video type (adjustment,
 // cinemagraph, combined…) joins Video Iteration and keeps its type as a tag on the thumbnail
 const videoTag = n => n.replace(/\bvideos?\b|\bdesign\b/gi, '').replace(/\s+/g, ' ').trim();

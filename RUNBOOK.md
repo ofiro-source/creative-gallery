@@ -20,7 +20,7 @@ join it with a tag) → banners → the rest. Social has no iterations. One card
 - **Card weight = concepts** = Asana "Number of Files". More than one shows a red tag ("▶ N videos", "N designs").
 - **Files Delivered** = all files incl. sizes: the task's row count in the creatives list (Builder tab) when it is
   there, otherwise Asana "Total Files to Design" (or concepts × sizes). Playables: every file, incl. the copy for
-  each ad network (decided by Ofir 2026-12-21; Hila counted versions only).
+  each ad network, from December on (Ofir, 2026-12-21). Sep–Oct and Nov keep Hila's rule (versions only).
 - **Creative type**: Asana's. UA "Tweak" tasks the list files as Video count as Video Iteration.
 - **Playables Ad** exist only in the list; month = Creation Date; one card per game (tools/playables.py).
 - **External videos without an Asana task** (Wider, Milkshake/Aurio…): one card per brand in `src/<key>-manual.json`,
@@ -75,4 +75,4 @@ card shows a placeholder; list it in the report.
 - RP Christmas Plinko (1220166173661718) is in Yael Review; add it when it reaches Ready/Live.
 - Two Figma cards in November have no image (LS Landing Page with a Spin Wheel, LS Email Template Refresh).
 - Sep–Oct, Influencers: RP Generic video link (1Qz7w2rVwfTdti9Kg-EMZMv3jABtIhv1f) is broken and hidden; needs a new link.
-- November: 10 playable games (Thunder Wheel Spin … Zeus Up) added 2026-12-21 without images or Drive links.
+- Sep–Oct and November stay exactly as Hila published them (Ofir, 2026-12-21): no changes there. The list has 10 Nov playable games (413 files) Hila did not include.
