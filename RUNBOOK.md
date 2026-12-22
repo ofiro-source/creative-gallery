@@ -57,6 +57,7 @@ Asana, Drive and Sheets are read-only. All commands run in the repo root. `work/
 2. `python3 tools/daily.py start work/board.html`. It aligns the current month (on days 1-5 also the previous one) with
    the board, opens a new month by itself, and prints per month: `READ <key> <range>` and `COMMENTS <key> [gids]`.
    If the board's Asana date is not today, carry on, but say so in the report.
+   An older "sheet read" date is normal: the 10:17 sync rewrites it only when the sheet changed. Do not report it.
 3. For each READ line: Sheets `get_values` with exactly that range (the answer is saved to a file when it is large;
    otherwise write it to a json file yourself), then `python3 tools/daily.py rows <key> <file>`.
    - `PLAYABLE LINK`: get the cell's hyperlink (`get_spreadsheet`, that cell, fields sheets.data.rowData.values.hyperlink and
