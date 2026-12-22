@@ -11,16 +11,15 @@ Order inside a department: New Video Design (LS before RP) → CAMPAIGN blocks �
 join it with a tag) → banners → the rest. Social has no iterations. One card per task, one image per card.
 
 ## Counting rules
-- **Month of a task** = the month its Asana Status FIRST became **Ready For Use or Live** (whichever first), Israel time.
-  - Search without filtering by current status.
-  - A Ready/Live that was followed by a move back to In Production (or an earlier stage: To Do, Pre Assign,
-    Brief Review, Waiting For Creative Approval, Yael Review) does not count; the first Ready/Live after the last
-    move-back does.
+- **The Creative Requests Board is the source of truth** (Ofir, 2026-12-22): both dashboards must show the same Files
+  Delivered in every month, Sep-Oct and Nov included. `tools/sync_board.py <key> <YYYY-MM> board.html` aligns the
+  month's tasks and files and writes every month's total to `data/board-totals.js`, which the hero tile shows.
+- **Month of a task** = the month its Asana Status FIRST became **Ready For Use**, Israel time. A later move back does
+  not change it. Search without filtering by current status.
   - A task already in an earlier month's data is never added again.
 - **Card weight = concepts** = Asana "Number of Files". More than one shows a red tag ("▶ N videos", "N designs").
-- **Files Delivered** = all files incl. sizes: the task's row count in the creatives list (Builder tab) when it is
-  there, otherwise Asana "Total Files to Design" (or concepts × sizes). Playables: every file, incl. the copy for
-  each ad network, from December on (Ofir, 2026-12-21). Sep–Oct and Nov keep Hila's rule (versions only).
+- **Files Delivered** = all files incl. sizes, the board's number per task (Asana), plus every playable file incl. the
+  copy for each ad network, plus external videos. The same rule for all months.
 - **Creative type**: Asana's. UA "Tweak" tasks the list files as Video count as Video Iteration.
 - **Playables Ad** exist only in the list; month = Creation Date; one card per game (tools/playables.py).
 - **External videos without an Asana task** (Wider, Milkshake/Aurio…): one card per brand in `src/<key>-manual.json`,
@@ -47,8 +46,8 @@ Concept, L Iteration, M Department, O Artist, Q Creative Link, R Task Link, S Cr
 Prefer a final file from the task's Drive folder (designer's Thumbnail_*.png, else a 1080x1920 → 1080x1350 →
 1080x1080 png/jpg/mp4; never briefs, references, feedback screenshots, PSDs, Proxy_ files). Download a small version
 with `curl -L -o work/<key>-thumbs/<gid>.img "https://lh3.googleusercontent.com/d/<fileId>=w600"` (rename to .jpg/.png
-by content type; an html answer means no preview). Fallback: an image attachment of the Asana task. No image → the
-card shows a placeholder; list it in the report.
+by content type; an html answer means no preview). Fallback: an image attachment of the Asana task. No image → use a frame
+of the video (or of the playable) as the cover (Ofir, 2026-12-22). Only if that fails the card shows a placeholder; list it in the report.
 
 ## Daily run (10:07 Israel time)
 1. Month key = current Israel month (`dec`, `jan`…). On the 1st, finish the previous month first (steps 2–6 for it),
@@ -62,7 +61,8 @@ card shows a placeholder; list it in the report.
    totalFiles, firstReady (ISO, +02:00), link.
 3. List: append new rows (above). New Playables rows and external videos appear automatically / via manual.json.
 4. Images for new cards (above).
-5. `python3 tools/build_month.py <key> "<Month YYYY>"`, then `python3 tools/prune_thumbs.py` and `python3 tools/stamp.py`.
+5. Save the live Requests Board page as board.html and run `python3 tools/sync_board.py <key> <YYYY-MM> board.html`;
+   resolve every NEED / DIFF line. Then `python3 tools/build_month.py <key> "<Month YYYY>"`, then `python3 tools/prune_thumbs.py` and `python3 tools/stamp.py`.
    Check the counts it prints. If nothing changed, stop here and just report "no changes".
 6. Commit to `main` with a message like "Dec 21: +6 cards" and push. Update `src/state.json` (`lastRun`).
 7. Verify on the live site only: after ~60 s open `https://ofiro-source.github.io/creative-gallery/?r=<n>`, check the
@@ -72,7 +72,7 @@ card shows a placeholder; list it in the report.
    Never say "updated" before step 7 passed.
 
 ## Open items
-- RP Christmas Plinko (1220166173661718) is in Yael Review; add it when it reaches Ready/Live.
-- Two Figma cards in November have no image (LS Landing Page with a Spin Wheel, LS Email Template Refresh).
 - Sep–Oct, Influencers: RP Generic video link (1Qz7w2rVwfTdti9Kg-EMZMv3jABtIhv1f) is broken and hidden; needs a new link.
-- Sep–Oct and November stay exactly as Hila published them (Ofir, 2026-12-21): no changes there. The list has 10 Nov playable games (413 files) Hila did not include.
+- Sep–Oct cards are a sample from the monthly deck without task ids, so not every task has a card; its total is the board's.
+- The board counts a deleted task named "Test" (1 file) in November; it has no card here.
+- The daily run is not scheduled yet.

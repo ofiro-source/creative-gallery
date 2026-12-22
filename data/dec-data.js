@@ -24,7 +24,7 @@ window.MONTH_TASKS["dec"] = [
     "creativeType": "Video Iteration",
     "concepts": 1,
     "sizes": 5,
-    "totalFiles": 4,
+    "totalFiles": 5,
     "firstReady": "2026-12-01T11:23:07+02:00",
     "link": "https://drive.google.com/drive/folders/1_TUc6s8SxwDClr3juCZnxszyscksyIdt",
     "thumb": "thumbs/60837574e23a.jpg",
@@ -52,10 +52,52 @@ window.MONTH_TASKS["dec"] = [
     "creativeType": "New Video Design",
     "concepts": 1,
     "sizes": 5,
-    "totalFiles": 4,
+    "totalFiles": 5,
     "firstReady": "2026-12-01T11:41:14+02:00",
     "link": "https://drive.google.com/drive/folders/1gPlXPPl_MMPwTvjBgSOwkCgSPXgOOIeA",
     "thumb": "thumbs/d22ccc0ecee1.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220134392892390",
+    "name": "LS - Video Iteration for Mr. Mad Hit Coin (Phone Falling)",
+    "dept": "UA",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Video Iteration",
+    "concepts": 1,
+    "sizes": 4,
+    "totalFiles": 4,
+    "firstReady": "2026-12-01T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1RBZ1q85jclWEPbP4nlwsGkY0C7srQjRx",
+    "thumb": "thumbs/a66191ad76cf.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220177971624801",
+    "name": "LS - Vampires / Gothic - 07/12/26",
+    "dept": "CRM",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Email Header",
+    "concepts": 5,
+    "sizes": 1,
+    "totalFiles": 5,
+    "firstReady": "2026-12-01T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1eOOpcEqfp3U0ABgonPkqzrDo-d3QKtcZ",
+    "thumb": "thumbs/98af97408a45.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220134851730670",
+    "name": "RP - Video Iteration - Hook of hand covering lens.",
+    "dept": "UA",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Video Iteration",
+    "concepts": 1,
+    "sizes": 4,
+    "totalFiles": 4,
+    "firstReady": "2026-12-01T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1A84MUU8gwRBYBVCumnj2tm8yQZTT2jyD",
+    "thumb": "thumbs/7cd34d857185.jpg",
     "hidden": false
   },
   {
@@ -115,6 +157,34 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220127119480221",
+    "name": "LS - New Banners for Christmas 2",
+    "dept": "UA",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": 9,
+    "totalFiles": 9,
+    "firstReady": "2026-12-02T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1cHCaDtsWzFUurF8LlFFIk1d9gEGHnHCP",
+    "thumb": "thumbs/50af4615d96b.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220973956814027",
+    "name": "🟠 RP - Video for CPP (Christmas related)",
+    "dept": "UA",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Store Assets Design",
+    "concepts": 1,
+    "sizes": 3,
+    "totalFiles": 3,
+    "firstReady": "2026-12-02T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1BAQbbcx8p1X_ZYVAFi8y8yifVVPOlKoG",
+    "thumb": "thumbs/60e80b62fd45.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221053704586861",
     "name": "🟠 RP - Update Image to include scratch card - 07/12/26",
     "dept": "CRM",
@@ -171,20 +241,6 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1220109832203835",
-    "name": "RP - Christmas Email Header Generic CRM - 02/12/26",
-    "dept": "CRM",
-    "brand": "RP (RealPrize)",
-    "creativeType": "Email Header",
-    "concepts": 5,
-    "sizes": 1,
-    "totalFiles": 5,
-    "firstReady": "2026-12-02T17:29:01+02:00",
-    "link": "https://drive.google.com/drive/folders/1qO1rWXDrBRIUpd_tfNZLXdKPv502XGfw",
-    "thumb": "thumbs/a00496fcc5f4.jpg",
-    "hidden": false
-  },
-  {
     "gid": "1220387269278257",
     "name": "RP - Christmas - SMC: Mosaic Valut - FB/IG - 17/12/2026",
     "dept": "SOCIAL",
@@ -224,20 +280,6 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-03T13:21:26+02:00",
     "link": "https://drive.google.com/drive/folders/1PkGSL9wxiEF6plosrGY_bzKDrqxRuhnO",
     "thumb": "thumbs/655dd968188b.jpg",
-    "hidden": false
-  },
-  {
-    "gid": "1220343449806446",
-    "name": "RP - Christmas - Mystery Gift Part 2 - FB/IG - 10/12/2026",
-    "dept": "SOCIAL",
-    "brand": "RP (RealPrize)",
-    "creativeType": "Video CinemaGraph Design",
-    "concepts": 1,
-    "sizes": 3,
-    "totalFiles": 3,
-    "firstReady": "2026-12-03T14:31:46+02:00",
-    "link": "https://drive.google.com/drive/folders/1KUyLmKMyNU2A1ifchM7x7ano2-3ASR_i",
-    "thumb": "thumbs/b61a7090bb2f.jpg",
     "hidden": false
   },
   {
@@ -430,7 +472,7 @@ window.MONTH_TASKS["dec"] = [
     "creativeType": "Video Iteration",
     "concepts": 2,
     "sizes": 4,
-    "totalFiles": 4,
+    "totalFiles": 8,
     "firstReady": "2026-12-03T22:52:45+02:00",
     "link": "https://drive.google.com/drive/folders/1D3EDoQIC28or1zi2dFYDT5WwlwAF7NZw",
     "thumb": "thumbs/afae19eecbe6.jpg",
@@ -493,20 +535,6 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1220127119480221",
-    "name": "LS - New Banners for Christmas 2",
-    "dept": "UA",
-    "brand": "LS (LoneStar)",
-    "creativeType": "Banner Design",
-    "concepts": 1,
-    "sizes": 9,
-    "totalFiles": 9,
-    "firstReady": "2026-12-06T10:51:41+02:00",
-    "link": "https://drive.google.com/drive/folders/1cHCaDtsWzFUurF8LlFFIk1d9gEGHnHCP",
-    "thumb": "thumbs/50af4615d96b.jpg",
-    "hidden": false
-  },
-  {
     "gid": "1220348345344716",
     "name": "RP - Christmas - SMC: Reward Wheel - FB/IG - 12/12/2026",
     "dept": "SOCIAL",
@@ -545,7 +573,7 @@ window.MONTH_TASKS["dec"] = [
     "totalFiles": 4,
     "firstReady": "2026-12-06T12:00:12+02:00",
     "link": "https://drive.google.com/drive/folders/18KFY2gqvZv4QwWVYHAb8eT_P-xdEqTr4",
-    "thumb": "",
+    "thumb": "thumbs/de55cc93e77c.jpg",
     "hidden": false
   },
   {
@@ -605,6 +633,34 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220905025060339",
+    "name": "LS - Email Template Refresh v2",
+    "dept": "CRM",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Email Header",
+    "concepts": 1,
+    "sizes": 1,
+    "totalFiles": 1,
+    "firstReady": "2026-12-07T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1SDzJKxPKxciKt_OvEVHMiYrVyIxW3plM",
+    "thumb": "thumbs/8227e2ef7893.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220561031903050",
+    "name": "RP - Email Template Refresh",
+    "dept": "CRM",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Design",
+    "concepts": 1,
+    "sizes": 1,
+    "totalFiles": 1,
+    "firstReady": "2026-12-07T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1wLSkpnXvInddFg_-0n2yZPTydpJYvlww",
+    "thumb": "thumbs/cdd8ab85a6f4.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221142470453046",
     "name": "LS - Lucky Penny 3 Pots: Super Wheel - Slot Banner (Template) - Dec 2026",
     "dept": "UA",
@@ -658,6 +714,20 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-07T18:10:11+02:00",
     "link": "https://drive.google.com/drive/folders/1xXiCRmzH56RD9cOw0ZcHjWWrT4aeuLBi",
     "thumb": "thumbs/76948d495727.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220974078905519",
+    "name": "🔴 LS - Video for CPP (Christmas related)",
+    "dept": "UA",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Store Assets Design",
+    "concepts": 1,
+    "sizes": 3,
+    "totalFiles": 3,
+    "firstReady": "2026-12-08T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1Rge5Gcn5W8TsLVgkdmiTKJrRXbEhuQzi",
+    "thumb": "thumbs/3d0d4cb8dece.jpg",
     "hidden": false
   },
   {
@@ -741,7 +811,7 @@ window.MONTH_TASKS["dec"] = [
     "totalFiles": 20,
     "firstReady": "2026-12-08T23:15:09+02:00",
     "link": "https://drive.google.com/drive/folders/1deV6zWq3cLPRQKNvJ4wTLZw-IJJ3j6fL",
-    "thumb": "",
+    "thumb": "thumbs/2a0c2b41ab9a.jpg",
     "hidden": false
   },
   {
@@ -766,24 +836,10 @@ window.MONTH_TASKS["dec"] = [
     "creativeType": "Video Iteration",
     "concepts": 20,
     "sizes": 1,
-    "totalFiles": 23,
+    "totalFiles": 20,
     "firstReady": "2026-12-08T23:24:16+02:00",
     "link": "https://drive.google.com/drive/folders/1QqLyVj2ofEDkvXdcNg1MBMZBxC9fAJ-d",
-    "thumb": "",
-    "hidden": false
-  },
-  {
-    "gid": "1220905025060339",
-    "name": "LS - Email Template Refresh v2",
-    "dept": "CRM",
-    "brand": "LS (LoneStar)",
-    "creativeType": "Email Header",
-    "concepts": 1,
-    "sizes": 1,
-    "totalFiles": 1,
-    "firstReady": "2026-12-09T09:08:33+02:00",
-    "link": "https://drive.google.com/drive/folders/1SDzJKxPKxciKt_OvEVHMiYrVyIxW3plM",
-    "thumb": "thumbs/8227e2ef7893.jpg",
+    "thumb": "thumbs/3fe988f275a5.jpg",
     "hidden": false
   },
   {
@@ -812,20 +868,6 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-09T12:08:00+02:00",
     "link": "https://drive.google.com/file/d/1dA2M5IQsgPKLvtLLQH348HH6GPEUNRBe/view",
     "thumb": "thumbs/9d2a167bbf98.jpg",
-    "hidden": false
-  },
-  {
-    "gid": "1220973956814027",
-    "name": "🟠 RP - Video for CPP (Christmas related)",
-    "dept": "UA",
-    "brand": "RP (RealPrize)",
-    "creativeType": "Store Assets Design",
-    "concepts": 1,
-    "sizes": 3,
-    "totalFiles": 3,
-    "firstReady": "2026-12-09T14:48:44+02:00",
-    "link": "https://drive.google.com/drive/folders/1BAQbbcx8p1X_ZYVAFi8y8yifVVPOlKoG",
-    "thumb": "thumbs/60e80b62fd45.jpg",
     "hidden": false
   },
   {
@@ -955,20 +997,6 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1220974078905519",
-    "name": "🔴 LS - Video for CPP (Christmas related)",
-    "dept": "UA",
-    "brand": "LS (LoneStar)",
-    "creativeType": "Store Assets Design",
-    "concepts": 1,
-    "sizes": 3,
-    "totalFiles": 3,
-    "firstReady": "2026-12-10T18:08:40+02:00",
-    "link": "https://drive.google.com/drive/folders/1Rge5Gcn5W8TsLVgkdmiTKJrRXbEhuQzi",
-    "thumb": "thumbs/3d0d4cb8dece.jpg",
-    "hidden": false
-  },
-  {
     "gid": "1220178038643025",
     "name": "🟠 LS - Xmas I - 14/12/26",
     "dept": "CRM",
@@ -983,6 +1011,34 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220114573606101",
+    "name": "RP - Christmas Offer Email Headers II - 14/12/26",
+    "dept": "CRM",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Email Header",
+    "concepts": 7,
+    "sizes": 1,
+    "totalFiles": 7,
+    "firstReady": "2026-12-13T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1Fj-eGjT_wvR4szhoAY9wUSAY33Y6_tE0",
+    "thumb": "thumbs/688f27e43d23.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220107325962868",
+    "name": "RP - NYE Email Headers Offers CRM - 28/12/26",
+    "dept": "CRM",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Email Header",
+    "concepts": 10,
+    "sizes": 1,
+    "totalFiles": 10,
+    "firstReady": "2026-12-13T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1swYgVNOKlMeyQBfgXqJOwoLuaxObEMP_",
+    "thumb": "thumbs/ffde1bfd5cdc.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221007611879556",
     "name": "RP - Next Gen - AI Character Master Sheets - Internal - 14/12/2026",
     "dept": "SOCIAL",
@@ -994,6 +1050,20 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-13T12:10:46+02:00",
     "link": "https://drive.google.com/drive/folders/16D4cuOCT7xKNphtrxh7mtSwd-5-eFTbq",
     "thumb": "thumbs/f6107198d0f1.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220429678054204",
+    "name": "RP - Christmas - SMC: Maze - FB/IG - 20/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": 3,
+    "totalFiles": 3,
+    "firstReady": "2026-12-13T13:20:26+02:00",
+    "link": "https://drive.google.com/drive/folders/1ogxT9rMxs0bSD4cTbVemoHI_Vgv6EAIR",
+    "thumb": "thumbs/373b6c1fdf70.jpg",
     "hidden": false
   },
   {
@@ -1053,6 +1123,20 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220470985188153",
+    "name": "RP - Christmas - Mini-Series: Advent Calendar (Part 3) - FB/IG/X - 25/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "New Video Design",
+    "concepts": 1,
+    "sizes": 4,
+    "totalFiles": 4,
+    "firstReady": "2026-12-13T20:33:06+02:00",
+    "link": "https://drive.google.com/drive/folders/1AbPbIg9QGUyZP_5AL80LuGyIf3uwjx0V",
+    "thumb": "thumbs/a5a6edfe067e.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1220134849294944",
     "name": "RP - Christmas - Grid - X - 17/12/2026",
     "dept": "SOCIAL",
@@ -1109,6 +1193,20 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220166420337241",
+    "name": "RP - Christmas - Naughty or Nice 2.0 - X - 19/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": 4,
+    "totalFiles": 4,
+    "firstReady": "2026-12-14T22:51:51+02:00",
+    "link": "https://drive.google.com/drive/u/1/folders/1TGOMLDDHqUEb-NOkTPv_Y5M-sZZl37rZ",
+    "thumb": "thumbs/f153a26fb35f.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221460504808353",
     "name": "🔴 RP - Logo Intro Animation - New Video",
     "dept": "ASO_VIP_HR",
@@ -1123,17 +1221,17 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1220114573606101",
-    "name": "RP - Christmas Offer Email Headers II - 14/12/26",
+    "gid": "1221276591579655",
+    "name": "LS - Xmas Extension - 17/12/26",
     "dept": "CRM",
-    "brand": "RP (RealPrize)",
+    "brand": "LS (LoneStar)",
     "creativeType": "Email Header",
-    "concepts": 7,
+    "concepts": 10,
     "sizes": 1,
-    "totalFiles": 7,
-    "firstReady": "2026-12-15T12:21:39+02:00",
-    "link": "https://drive.google.com/drive/folders/1Fj-eGjT_wvR4szhoAY9wUSAY33Y6_tE0",
-    "thumb": "thumbs/688f27e43d23.jpg",
+    "totalFiles": 10,
+    "firstReady": "2026-12-15T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1xh9h1B1eLO5hb4KNyAMYJnN-xRC9DMwl",
+    "thumb": "thumbs/401b66fd96b1.jpg",
     "hidden": false
   },
   {
@@ -1151,20 +1249,6 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1221276591579655",
-    "name": "LS - Xmas Extension - 17/12/26",
-    "dept": "CRM",
-    "brand": "LS (LoneStar)",
-    "creativeType": "Email Header",
-    "concepts": 10,
-    "sizes": 1,
-    "totalFiles": 10,
-    "firstReady": "2026-12-16T09:28:50+02:00",
-    "link": "https://drive.google.com/drive/folders/1xh9h1B1eLO5hb4KNyAMYJnN-xRC9DMwl",
-    "thumb": "thumbs/401b66fd96b1.jpg",
-    "hidden": false
-  },
-  {
     "gid": "1221443673253261",
     "name": "🟠 LS - AppLovin 60s Tweak Iterations - 20/12/26",
     "dept": "UA",
@@ -1172,7 +1256,7 @@ window.MONTH_TASKS["dec"] = [
     "creativeType": "Video Iteration",
     "concepts": 20,
     "sizes": 1,
-    "totalFiles": 25,
+    "totalFiles": 20,
     "firstReady": "2026-12-16T09:44:42+02:00",
     "link": "https://drive.google.com/drive/folders/17oxKpwoJzxhUXAfy-8T0_rhcyfpSWgdB",
     "thumb": "thumbs/0050a0e8fae5.jpg",
@@ -1193,6 +1277,48 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1221381383498277",
+    "name": "🟠 RP - Christmas Holiday Pass - 21/12/2026",
+    "dept": "CRM",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Email Header",
+    "concepts": 6,
+    "sizes": 1,
+    "totalFiles": 6,
+    "firstReady": "2026-12-16T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1hto1O445UgQWnpHUNGFkeXPUsmAg-x9W",
+    "thumb": "thumbs/2d3d7567f5e6.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220431597463624",
+    "name": "RP - Christmas - SMC: Spot the Candy Cane - FB/IG - 22/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": 3,
+    "totalFiles": 3,
+    "firstReady": "2026-12-16T12:48:16+02:00",
+    "link": "https://drive.google.com/drive/folders/1t4qu8qPyiNbH8DorYC5Jg-t-0y5ssFgj",
+    "thumb": "thumbs/465f7704d563.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1221381435562133",
+    "name": "🟠 LS - Christmas Holiday Pass - 21/12/2026",
+    "dept": "CRM",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Email Header",
+    "concepts": 6,
+    "sizes": 6,
+    "totalFiles": 6,
+    "firstReady": "2026-12-16T13:11:39+02:00",
+    "link": "https://drive.google.com/drive/folders/1k108MP280bSaqHOJJHixb5coAOusHU5Y",
+    "thumb": "thumbs/2b0c31a19840.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1220392125692171",
     "name": "RP - Christmas - Giveaway - FB/IG - 19/12/2026",
     "dept": "SOCIAL",
@@ -1204,6 +1330,20 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-16T13:16:22+02:00",
     "link": "https://drive.google.com/drive/folders/1DnZPPq7rOPZFLbrT2GQ97icPwYNS2eHo",
     "thumb": "thumbs/ae6071186841.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220602752601218",
+    "name": "RP - 60K Followers Milestone - X - 30/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 3,
+    "sizes": 12,
+    "totalFiles": 12,
+    "firstReady": "2026-12-16T14:22:55+02:00",
+    "link": "https://drive.google.com/drive/folders/1gVYwBLT9rgIoS21UtmYO-k738L7lbYzX",
+    "thumb": "thumbs/63071587c4f8.jpg",
     "hidden": false
   },
   {
@@ -1235,6 +1375,20 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220487687759462",
+    "name": "RP - Christmas - SMC: Plinko Board - FB/IG - 26/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Video CinemaGraph Design",
+    "concepts": 1,
+    "sizes": 3,
+    "totalFiles": 3,
+    "firstReady": "2026-12-16T15:24:16+02:00",
+    "link": "https://drive.google.com/drive/folders/1GUPP7Cxu2IwCk-Gi3KdLh1CCTNBd_mKI",
+    "thumb": "thumbs/39c54d078a3f.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221232188340120",
     "name": "LS - Snow - 04/01/27",
     "dept": "CRM",
@@ -1246,20 +1400,6 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-16T15:56:31+02:00",
     "link": "https://drive.google.com/drive/folders/1HtABUWFrYnFS0eApoljWGnynTw-Mmusm",
     "thumb": "thumbs/e3f5bd392d7f.jpg",
-    "hidden": false
-  },
-  {
-    "gid": "1220107325962868",
-    "name": "RP - NYE Email Headers Offers CRM - 28/12/26",
-    "dept": "CRM",
-    "brand": "RP (RealPrize)",
-    "creativeType": "Email Header",
-    "concepts": 10,
-    "sizes": 1,
-    "totalFiles": 10,
-    "firstReady": "2026-12-16T15:58:33+02:00",
-    "link": "https://drive.google.com/drive/folders/1swYgVNOKlMeyQBfgXqJOwoLuaxObEMP_",
-    "thumb": "thumbs/ffde1bfd5cdc.jpg",
     "hidden": false
   },
   {
@@ -1361,6 +1501,20 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1220166173661718",
+    "name": "RP - Christmas - Plinko - X - 22/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "New Video Design",
+    "concepts": 1,
+    "sizes": 1,
+    "totalFiles": 1,
+    "firstReady": "2026-12-17T14:10:56+02:00",
+    "link": "https://drive.google.com/drive/u/0/folders/12IO2r2H9SnDwl20yRteiKyVmRzUg_rzA",
+    "thumb": "thumbs/687ff8645e4a.jpg",
+    "hidden": false
+  },
+  {
     "gid": "1221236652911929",
     "name": "LS - New Year Most Played Game - 29/12/26",
     "dept": "CRM",
@@ -1386,6 +1540,20 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-17T17:11:12+02:00",
     "link": "https://drive.google.com/drive/folders/1EvM-XhSL6RKdKuIZZzigP7ISRSMskOXw",
     "thumb": "thumbs/9a3fd27f9172.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1220177915897341",
+    "name": "LS - Xmas II - 21/12/26",
+    "dept": "CRM",
+    "brand": "LS (LoneStar)",
+    "creativeType": "Email Header",
+    "concepts": 10,
+    "sizes": 10,
+    "totalFiles": 10,
+    "firstReady": "2026-12-17T17:43:43+02:00",
+    "link": "https://drive.google.com/drive/folders/1uiBT-TFC-jcWzN3ZvPCp8T6cRJNfKYi7",
+    "thumb": "thumbs/ac80cf5bed23.jpg",
     "hidden": false
   },
   {
@@ -1431,17 +1599,17 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
-    "gid": "1221381383498277",
-    "name": "🟠 RP - Christmas Holiday Pass - 21/12/2026",
-    "dept": "CRM",
+    "gid": "1220704075862917",
+    "name": "RP - Winter - Discord - Snowfall Surprise - 7/1/2027",
+    "dept": "SOCIAL",
     "brand": "RP (RealPrize)",
-    "creativeType": "Email Header",
-    "concepts": 6,
-    "sizes": 1,
-    "totalFiles": 6,
-    "firstReady": "2026-12-21T10:20:42+02:00",
-    "link": "https://drive.google.com/drive/folders/1hto1O445UgQWnpHUNGFkeXPUsmAg-x9W",
-    "thumb": "thumbs/2d3d7567f5e6.jpg",
+    "creativeType": "Banner Design",
+    "concepts": 4,
+    "sizes": 4,
+    "totalFiles": 4,
+    "firstReady": "2026-12-21T23:27:23+02:00",
+    "link": "https://drive.google.com/drive/folders/1pMvHg_jayi3Aoywen8JhrnnBogCY3LeR",
+    "thumb": "thumbs/f5acb3c56961.jpg",
     "hidden": false
   },
   {
@@ -1456,6 +1624,6 @@ window.MONTH_TASKS["dec"] = [
     "firstReady": "2026-12-13T13:53:00+02:00",
     "link": "https://drive.google.com/drive/folders/1I88ofPC2dL7ooyhGdJYC2khgtJDPPEV3",
     "hidden": false,
-    "thumb": ""
+    "thumb": "thumbs/2de247e63a39.jpg"
   }
 ];

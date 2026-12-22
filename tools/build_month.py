@@ -74,6 +74,8 @@ def main(key, label):
         in_list = lst['tasks'].get(t['gid'])
         # files delivered: rows in the creatives list when the task is there, otherwise Asana
         files = in_list['rows'] if in_list else asana_files
+        # the Requests Board number wins, so both dashboards show the same total (tools/sync_board.py)
+        files = t.get('boardFiles') or files
         if dept == 'UA' and not in_list:
             gaps.append(f"UA task not in the creatives list: {t['name'].strip()} ({t['gid']})")
         elif in_list and in_list['rows'] != asana_files:

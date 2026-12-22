@@ -43,7 +43,7 @@
 
   // Playable ads (UA only, from the creatives list): one card per game, weight = playable versions
   const LIST_URL = 'https://docs.google.com/spreadsheets/d/1FSu7kpaOtbd-lgKm1_jshLseK_v-q9BiST6g3IEN9S4/edit?gid=438477462';
-  // allFiles: count every file incl. network exports (Ofir's months); Hila's months count versions only
+  // allFiles: count every file incl. network exports (all months); otherwise versions only
   window.addPlayables = function (model, games, allFiles) {
     const ua = model.depts.find(d => d.name === 'UA');
     if (!ua || !games || !games.length) return;
