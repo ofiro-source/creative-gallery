@@ -47,10 +47,12 @@ with `curl -L -o work/<key>-thumbs/<gid>.img "https://lh3.googleusercontent.com/
 by content type; an html answer means no preview). Fallback: an image attachment of the Asana task. No image → use a frame
 of the video (or of the playable) as the cover (Ofir, 2026-12-22). Only if that fails the card shows a placeholder; list it in the report.
 
-## Daily run (about 10:35 Israel time, local scheduled task `creative-gallery-daily`)
+## Daily run (10:37 Israel time, cloud scheduled task "Creative gallery daily update (cloud)")
 Runs after both refreshes of the Requests Board (08:58 from Asana, 10:17 from the Builder tab), so both show the same.
+The task runs in the cloud environment "Gallery", whose allowed domains include drive.google.com, lh3.googleusercontent.com
+and ofiro-source.github.io. Outside macOS the image step needs Pillow: `python3 -m pip install -q pillow`.
 Asana, Drive and Sheets are read-only. All commands run in the repo root. `work/` is git-ignored: keep downloads there.
-1. `git pull --ff-only`. Read the live board (claude-artifacts `read_file`, slug `f0d00107-3c59-433e-95a4-20a2bd7c93f4`,
+1. `git pull --ff-only`. Read the live board, now titled "Creative Dashboard" (Artifact tool, or claude-artifacts `read_file`, slug `f0d00107-3c59-433e-95a4-20a2bd7c93f4`,
    paths ["index.html"]) and copy the saved file to `work/board.html`.
 2. `python3 tools/daily.py start work/board.html`. It aligns the current month (on days 1-5 also the previous one) with
    the board, opens a new month by itself, and prints per month: `READ <key> <range>` and `COMMENTS <key> [gids]`.
@@ -70,7 +72,7 @@ Asana, Drive and Sheets are read-only. All commands run in the repo root. `work/
      `src/<key>-tasks.json`.
    - `NO COVER`: put an image at the path it prints. Tasks: a final image attached to the Asana task, or a Figma
      screenshot. Playables (Sett ones are HTML only): download one "Full" .html of the game with the Drive connector into
-     its own empty folder, open it in the app's built-in browser at 360x640, wait 7 s, screenshot. Never briefs,
+     its own empty folder, open it in a browser at 360x640, wait 7 s, screenshot (if there is no browser, report it). Never briefs,
      references or internal documents. If nothing works, leave the placeholder and report it.
 5. `python3 tools/daily.py finish work/board.html`. It must end with `RESULT ok`. On `RESULT PROBLEM` (MISMATCH, DIFF or
    STOP) push nothing: `git checkout -- . && git clean -fdq data src thumbs`, and report the lines.
