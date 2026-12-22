@@ -27,7 +27,8 @@ SEPOCT.stats.videos = 192;
 const MONTHS = [
   { key: 'sep-oct', label: 'Sep – Oct 2026', sub: 'Our work through September–October', model: SEPOCT },
   { key: 'nov', label: 'Nov 2026', sub: 'Our work through November', model: window.buildMonth(window.NOV_TASKS || [], SEPOCT.brands) },
-  { key: 'dec', label: 'Dec 2026 – so far', sub: 'Our work through December (so far)', model: window.buildMonth((window.MONTH_TASKS || {}).dec || [], SEPOCT.brands) }
+  // Dec 2026 and later: data/months.js, written by the daily run
+  ...(window.MONTH_LIST || []).map(m => ({ ...m, model: window.buildMonth((window.MONTH_TASKS || {})[m.key] || [], SEPOCT.brands) }))
 ];
 // every playable file counts, and Files Delivered is the Requests Board total for the month (tools/sync_board.py)
 MONTHS.forEach(m => {

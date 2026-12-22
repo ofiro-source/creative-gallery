@@ -6,7 +6,7 @@ Usage: python3 tools/sync_board.py <key> <YYYY-MM> board.html [extra.json ...]
               firstReady, link) for tasks not in src/<key>-tasks.json yet
 Changes only src/<key>-tasks.json: adds tasks the board counts in the month, removes the ones it does not, and stores
 the board's file number as "boardFiles" (build_month.py uses it first). Then run build_month.py.
-Prints NEED for tasks with no details, and DIFF when playables or external videos differ. Exit code 1 if anything is open.
+Prints DIFF when playables or external videos differ. Exit code 1 if anything is open.
 """
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -34,10 +34,10 @@ def main(key, month, board, *extras):
     for g, b in want.items():
         if g in have:
             continue
-        t = more.get(g)
-        if not t:
-            print('NEED', g, b['n']); bad = 1
-            continue
+        t = more.get(g) or {  # the board has all the details except the Drive link and the image (tools/daily.py covers)
+            'gid': g, 'name': b['n'], 'department': b['dp'], 'creativeType': b.get('ct') or 'Other', 'link': '', 'thumb': '',
+            'brand': {'RP': 'RP (RealPrize)', 'LS': 'LS (LoneStar)'}.get(b['b'], b['b']), 'concepts': max(1, round(b.get('f') or 1)),
+            'sizes': None, 'totalFiles': files(b), 'firstReady': (b.get('fr') or b['m'] + '-01') + 'T12:00:00+02:00'}
         n = {k: t.get(k) for k in ('gid', 'name', 'department', 'brand', 'creativeType', 'concepts', 'sizes', 'totalFiles', 'firstReady', 'link', 'thumb')}
         n['department'] = n['department'] or DEPT.get(t['dept'], t['dept'])
         n['thumb'] = n['thumb'] or ''

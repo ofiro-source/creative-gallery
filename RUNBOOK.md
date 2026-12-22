@@ -38,9 +38,7 @@ Department `1210781477488120`, Brand `1210030575085855`, Creative Type `12107813
 ## Creatives list
 Sheet `1FSu7kpaOtbd-lgKm1_jshLseK_v-q9BiST6g3IEN9S4`, tab **Builder**. Columns: G Product, I Creative Type, K Sub
 Concept, L Iteration, M Department, O Artist, Q Creative Link, R Task Link, S Creation Date (dd/mm/yyyy).
-`src/<key>-list.json` keeps a summary and `lastRow`; a daily run reads only rows after `lastRow`
-(`Builder!A<lastRow+1>:S<lastRow+300>`) and appends them with `tools/list_summary.py <key> <mm/yyyy> new.json --append`
-(`new.json` = `{"firstRow": lastRow+1, "values": [...]}`, keep only rows with a Creation Date).
+`src/<key>-list.json` keeps a summary, filled by `tools/daily.py rows`.
 
 ## Images
 Prefer a final file from the task's Drive folder (designer's Thumbnail_*.png, else a 1080x1920 → 1080x1350 →
@@ -49,31 +47,41 @@ with `curl -L -o work/<key>-thumbs/<gid>.img "https://lh3.googleusercontent.com/
 by content type; an html answer means no preview). Fallback: an image attachment of the Asana task. No image → use a frame
 of the video (or of the playable) as the cover (Ofir, 2026-12-22). Only if that fails the card shows a placeholder; list it in the report.
 
-## Daily run (10:07 Israel time)
-1. Month key = current Israel month (`dec`, `jan`…). On the 1st, finish the previous month first (steps 2–6 for it),
-   then start the new one: add `<script src="data/<key>-data.js">` before `js/gallery.js` in index.html and a
-   `MONTHS` entry in js/gallery.js (`label: 'Jan 2027 – so far'`); when a month ends, drop "– so far" from its label.
-2. Asana: search the project for tasks with Status Ready For Use, and separately Live, modified since the last run
-   (`src/state.json` → `lastRun`; split by creation date if a search returns 100). For every task not yet in any
-   month's `src/*-tasks.json`, read its full story history (rule above) and decide its month. Also re-read tasks
-   of the current month that changed since the last run (a move-back may remove or re-date them).
-   Add each new one to `src/<key>-tasks.json`: gid, name, department, brand, creativeType, concepts, sizes,
-   totalFiles, firstReady (ISO, +02:00), link.
-3. List: append new rows (above). New Playables rows and external videos appear automatically / via manual.json.
-4. Images for new cards (above).
-5. Save the live Requests Board page as board.html and run `python3 tools/sync_board.py <key> <YYYY-MM> board.html`;
-   resolve every NEED / DIFF line. Then `python3 tools/build_month.py <key> "<Month YYYY>"`, then `python3 tools/prune_thumbs.py` and `python3 tools/stamp.py`.
-   Check the counts it prints. If nothing changed, stop here and just report "no changes".
-6. Commit to `main` with a message like "Dec 21: +6 cards" and push. Update `src/state.json` (`lastRun`).
-7. Verify on the live site only: after ~60 s open `https://ofiro-source.github.io/creative-gallery/?r=<n>`, check the
-   month's "n of n creatives", Files Delivered, order (new video before iterations) and no broken images.
-8. Send Ofir a short Slack DM: cards added (name · department · concepts), new totals, GAP lines from the build
-   (list vs Asana file differences, UA tasks missing from the list), cards without images, anything odd.
-   Never say "updated" before step 7 passed.
+## Daily run (about 10:35 Israel time, local scheduled task `creative-gallery-daily`)
+Runs after both refreshes of the Requests Board (08:58 from Asana, 10:17 from the Builder tab), so both show the same.
+Asana, Drive and Sheets are read-only. All commands run in the repo root. `work/` is git-ignored: keep downloads there.
+1. `git pull --ff-only`. Read the live board (claude-artifacts `read_file`, slug `f0d00107-3c59-433e-95a4-20a2bd7c93f4`,
+   paths ["index.html"]) and copy the saved file to `work/board.html`.
+2. `python3 tools/daily.py start work/board.html`. It aligns the current month (on days 1-5 also the previous one) with
+   the board, opens a new month by itself, and prints per month: `READ <key> <range>` and `COMMENTS <key> [gids]`.
+   If the board's Asana date is not today, carry on, but say so in the report.
+3. For each READ line: Sheets `get_values` with exactly that range (the answer is saved to a file when it is large;
+   otherwise write it to a json file yourself), then `python3 tools/daily.py rows <key> <file>`.
+   - `PLAYABLE LINK`: get the cell's hyperlink (`get_spreadsheet`, that cell, fields sheets.data.rowData.values.hyperlink and
+     textFormatRuns) = the network folder; the game folder is its parent (Drive `get_file_metadata`, parentId). Add
+     {"<game>": "https://drive.google.com/drive/folders/<id>"} to `src/<key>-playables-links.json`.
+   - `VENDOR CARD`: find the vendor's delivery folder in Drive (search a file by its Builder File Name, then go up to the
+     batch folder) and set `link` for that gid in `src/<key>-manual.json`.
+4. For each COMMENTS line with gids: Asana `get_task_stories` (task_ids up to 50, resource_subtype comment_added,
+   sort_ascending true, limit 20, opt_fields created_at,text). Save each answer to a file. Then, always, also with no gids:
+   `python3 tools/daily.py covers <key> [files…]`. It takes the link from the comments and a preview image (for a video:
+   a frame) from the Drive folder.
+   - `NO LINK`: look for a Figma link in the comments, else use `https://app.asana.com/0/0/<gid>`; set `link` in
+     `src/<key>-tasks.json`.
+   - `NO COVER`: put an image at the path it prints. Tasks: a final image attached to the Asana task, or a Figma
+     screenshot. Playables (Sett ones are HTML only): download one "Full" .html of the game with the Drive connector into
+     its own empty folder, open it in the app's built-in browser at 360x640, wait 7 s, screenshot. Never briefs,
+     references or internal documents. If nothing works, leave the placeholder and report it.
+5. `python3 tools/daily.py finish work/board.html`. It must end with `RESULT ok`. On `RESULT PROBLEM` (MISMATCH, DIFF or
+   STOP) push nothing: `git checkout -- . && git clean -fdq data src thumbs`, and report the lines.
+6. `RESULT ok | no changes`: stop and report. `changed`: commit to `main` as ofiro-source
+   <371875355+ofiro-source@users.noreply.github.com>, message like "Dec 23: Dec 1,290 files (+4 tasks)", push. Never force-push.
+7. Verify the live site: after about 60 s `curl -s "https://ofiro-source.github.io/creative-gallery/data/board-totals.js?r=<n>"`
+   must show the new totals (retry up to 5 minutes). Never say "updated" before this passed.
+8. Report in Hebrew, 2-4 short lines: tasks and playables added, the month's total, cards without image or link, problems.
 
 ## Open items
 - Sep–Oct, Influencers: RP Generic video link (1Qz7w2rVwfTdti9Kg-EMZMv3jABtIhv1f) is broken and hidden; needs a new link.
 - Sep–Oct = the deck's cards plus `data/sepoct-extra.js` (144 tasks the deck left out, added 2026-12-22). Six counted tasks
   have no card: four internal documents, and two whose Drive link is broken (RP - End Frame TikTok, RP_Logo_legal_all_sizes).
 - The board counts a deleted task named "Test" (1 file) in November; it has no card here.
-- The daily run is not scheduled yet.
