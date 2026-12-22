@@ -8,6 +8,19 @@ for (const d of SEPOCT.depts) {
   d.categories.forEach(c => { c.items = c.items.filter(keep); });
   d.categories = d.categories.filter(c => c.items.length);
 }
+// tasks the deck left out (data/sepoct-extra.js): videos get their own category, the rest joins the department's artworks
+for (const x of window.SEPOCT_EXTRA || []) {
+  const d = SEPOCT.depts.find(y => y.name === x.dept);
+  if (!d) continue;
+  const art = d.categories.find(c => /artworks/i.test(c.name));
+  const name = /video|cinemagraph/i.test(x.type) || !art ? x.type : art.name;
+  let cat = d.categories.find(c => c.brand === x.brand && c.name === name);
+  if (!cat) { cat = { id: `${d.id}|${x.brand}|${name}`, name, brand: x.brand, dept: d, slides: [], items: [] }; d.categories.push(cat); }
+  const item = { title: x.title, href: x.href, img: x.img, brand: x.brand, brandName: SEPOCT.brands[x.brand], dept: d, cat, qty: x.qty };
+  cat.items.push(item); d.items.push(item); SEPOCT.items.push(item);
+}
+// never show more creatives in a department than its total
+for (const d of SEPOCT.depts) d.total = Math.max(d.total, d.items.reduce((a, it) => a + (it.qty || 1), 0));
 // videos delivered in Sep-Oct (new + iterations, no resizes), from the Asana monthly reports: 59 Sep + 133 Oct
 SEPOCT.stats.videos = 192;
 // one entry per month button; each model has the same shape (depts, items, stats, brands)

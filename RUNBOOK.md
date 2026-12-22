@@ -73,6 +73,7 @@ of the video (or of the playable) as the cover (Ofir, 2026-12-22). Only if that 
 
 ## Open items
 - Sep–Oct, Influencers: RP Generic video link (1Qz7w2rVwfTdti9Kg-EMZMv3jABtIhv1f) is broken and hidden; needs a new link.
-- Sep–Oct cards are a sample from the monthly deck without task ids, so not every task has a card; its total is the board's.
+- Sep–Oct = the deck's cards plus `data/sepoct-extra.js` (144 tasks the deck left out, added 2026-12-22). Six counted tasks
+  have no card: four internal documents, and two whose Drive link is broken (RP - End Frame TikTok, RP_Logo_legal_all_sizes).
 - The board counts a deleted task named "Test" (1 file) in November; it has no card here.
 - The daily run is not scheduled yet.
