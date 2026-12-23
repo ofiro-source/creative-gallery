@@ -555,5 +555,125 @@ window.PLAYABLES["dec"] = [
     "studio": "Quiiiz",
     "link": "https://drive.google.com/drive/folders/1x7ClmG_AT5vS6uDmYDoaxoaAK9_TWw6o",
     "thumb": "thumbs/e77b24552bec.jpg"
+  },
+  {
+    "game": "Pink Clovers XXXL The Waiting Clover Cell",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1GAv4piW_QAy1JcLQsOR1em0hl9Zhyl0r",
+    "thumb": "thumbs/7a8cf2c4d537.jpg"
+  },
+  {
+    "game": "The Next Candy Falls",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1ietJr9FklclzruqrYoNboO4zRuOeJDlY",
+    "thumb": "thumbs/18f20a604f15.jpg"
+  },
+  {
+    "game": "The Train Reveals Its Cargo",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1omdk2WAa58JYnsxhNr2wT10V7mU1TYrY",
+    "thumb": "thumbs/779c6027dca9.jpg"
+  },
+  {
+    "game": "3 Super Hot Chillies",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1hfrFOtrVDjDHTDxJP-pEKf47NVChdHyn",
+    "thumb": "thumbs/b69b155f4867.jpg"
+  },
+  {
+    "game": "Blue Jewel Reels",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1xKY9Be76EUFlZf9mpU0jsmp9vHegX_QE",
+    "thumb": "thumbs/f78158bc9b69.jpg"
+  },
+  {
+    "game": "Lucky Penny 3 Pots Super Wheel",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1ug41una7tPZ9bLLFu8NbhrKStXIgeA6v",
+    "thumb": "thumbs/776ea8115dc2.jpg"
+  },
+  {
+    "game": "Meow Mummy",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1E0uSgddz5Cu4JRuuHCnaIS8waijFPbHa",
+    "thumb": "thumbs/8a1991bb7e6a.jpg"
+  },
+  {
+    "game": "Grid Smash Reveal",
+    "brand": "LS",
+    "versions": 7,
+    "files": 56,
+    "networks": 8,
+    "studio": "Sett",
+    "link": "https://drive.google.com/drive/folders/1iMAPbBM-kalzF8nPLuUIDaLVsMMKhYiK",
+    "thumb": "thumbs/78325c1090d3.jpg"
+  },
+  {
+    "game": "Voltage Blitz Zeus Up",
+    "brand": "LS",
+    "versions": 3,
+    "files": 3,
+    "networks": 1,
+    "studio": "Quiiiz",
+    "link": "https://drive.google.com/drive/folders/1Nswaeu9c2v5KoV2t0uLiqH0j5VU3L9Tu",
+    "thumb": "thumbs/9d34d798278a.jpg"
+  },
+  {
+    "game": "Chili Champs",
+    "brand": "LS",
+    "versions": 3,
+    "files": 24,
+    "networks": 8,
+    "studio": "Quiiiz",
+    "link": "https://drive.google.com/drive/folders/1YqwQZFVmSo-RyDpw2fPuQ88DNiKmk-p9",
+    "thumb": "thumbs/408d570bb523.jpg"
+  },
+  {
+    "game": "Puff And Puff",
+    "brand": "LS",
+    "versions": 3,
+    "files": 24,
+    "networks": 8,
+    "studio": "Quiiiz",
+    "link": "https://drive.google.com/drive/folders/1DXLRbS5xHyLSRuNTqmw-wu8iRjKRXD0G",
+    "thumb": "thumbs/63f94d5755d8.jpg"
+  },
+  {
+    "game": "Shadow Wolves",
+    "brand": "LS",
+    "versions": 3,
+    "files": 24,
+    "networks": 8,
+    "studio": "Quiiiz",
+    "link": "https://drive.google.com/drive/folders/1NZrHsbhERBsTCnkQ7z3C3VnABQpTvXYZ",
+    "thumb": "thumbs/a6caf23b6509.jpg"
   }
 ];

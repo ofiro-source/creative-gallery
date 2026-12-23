@@ -5,13 +5,28 @@
   "dept": "UA",
   "brand": "RP (RealPrize)",
   "creativeType": "New Video Design",
-  "concepts": 33,
+  "concepts": 83,
   "sizes": null,
-  "totalFiles": 59,
+  "totalFiles": 188,
   "firstReady": "2026-12-13T13:53:00+02:00",
   "link": "https://drive.google.com/drive/folders/1I88ofPC2dL7ooyhGdJYC2khgtJDPPEV3",
   "hidden": false,
   "thumb": "thumbs/2de247e63a39.jpg",
   "vendor": "WiderExternal"
+ },
+ {
+  "gid": "wider-ls-dec",
+  "vendor": "WiderExternal",
+  "name": "LS - Wider Videos",
+  "dept": "UA",
+  "brand": "LS (LoneStar)",
+  "creativeType": "New Video Design",
+  "sizes": null,
+  "firstReady": "2026-12-22T12:00:00+02:00",
+  "link": "https://drive.google.com/drive/folders/1f2bTeS_JMUCV6dC0XHMcqK2eT1q58Aqw",
+  "hidden": false,
+  "thumb": "thumbs/dd8ab5be9807.jpg",
+  "concepts": 10,
+  "totalFiles": 30
  }
 ]
