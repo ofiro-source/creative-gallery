@@ -5924,6 +5924,12 @@
    "types": [
     "Video"
    ]
+  },
+  "1221056704262592": {
+   "rows": 4,
+   "types": [
+    "Video"
+   ]
   }
  },
  "playables": [
@@ -14130,6 +14136,174 @@
    "QuiiizExternal",
    "vungle",
    "22/12/2026 23:50:14"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndUnity",
+   "QuiiizExternal",
+   "unity",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickUnity",
+   "QuiiizExternal",
+   "unity",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickUnity",
+   "QuiiizExternal",
+   "unity",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndSmadex",
+   "QuiiizExternal",
+   "smadex",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickSmadex",
+   "QuiiizExternal",
+   "smadex",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickSmadex",
+   "QuiiizExternal",
+   "smadex",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndMoloco",
+   "QuiiizExternal",
+   "moloco",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickMoloco",
+   "QuiiizExternal",
+   "moloco",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickMoloco",
+   "QuiiizExternal",
+   "moloco",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndLiftoff",
+   "QuiiizExternal",
+   "liftoff",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickLiftoff",
+   "QuiiizExternal",
+   "liftoff",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickLiftoff",
+   "QuiiizExternal",
+   "liftoff",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndFB",
+   "QuiiizExternal",
+   "facebook",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickFB",
+   "QuiiizExternal",
+   "facebook",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickFB",
+   "QuiiizExternal",
+   "facebook",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndApplovin",
+   "QuiiizExternal",
+   "applovin",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickApplovin",
+   "QuiiizExternal",
+   "applovin",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickApplovin",
+   "QuiiizExternal",
+   "applovin",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndMintegral",
+   "QuiiizExternal",
+   "mintegral",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickMintegral",
+   "QuiiizExternal",
+   "mintegral",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickMintegral",
+   "QuiiizExternal",
+   "mintegral",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidonEndVungle",
+   "QuiiizExternal",
+   "vungle",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon1clickVungle",
+   "QuiiizExternal",
+   "vungle",
+   "24/12/2026 00:59:09"
+  ],
+  [
+   "LS",
+   "StrikeOfPoseidon3clickVungle",
+   "QuiiizExternal",
+   "vungle",
+   "24/12/2026 00:59:09"
   ]
  ],
  "externalVideos": [
@@ -15660,5 +15834,5 @@
    "22/12/2026 07:33:52"
   ]
  ],
- "lastRow": 10031
+ "lastRow": 10059
 }

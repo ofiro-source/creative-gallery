@@ -675,5 +675,15 @@ window.PLAYABLES["dec"] = [
     "studio": "Quiiiz",
     "link": "https://drive.google.com/drive/folders/1NZrHsbhERBsTCnkQ7z3C3VnABQpTvXYZ",
     "thumb": "thumbs/a6caf23b6509.jpg"
+  },
+  {
+    "game": "Strike Of Poseidon",
+    "brand": "LS",
+    "versions": 3,
+    "files": 24,
+    "networks": 8,
+    "studio": "Quiiiz",
+    "link": "https://drive.google.com/drive/folders/1xAL5MZNPrinrddncvrBQqpvcRKfF9GoF",
+    "thumb": "thumbs/c4cb01d3ae85.jpg"
   }
 ];
