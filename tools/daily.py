@@ -83,9 +83,9 @@ def rows(key, path):
     save(f'{key}-list.json', lst)
     manual = load(f'{key}-manual.json', [])
     groups = collections.OrderedDict()
-    for product, sub, _it, artist, date in lst['externalVideos']:
+    for product, sub, it, artist, date in lst['externalVideos']:
         if artist in VENDORS:
-            groups.setdefault(('RP' if product == 'RP' else 'LS', artist), []).append((sub, date))
+            groups.setdefault(('RP' if product == 'RP' else 'LS', artist), []).append((sub, date, it))
     for (brand, artist), v in groups.items():
         c = next((m for m in manual if m.get('vendor') == artist and m['brand'].startswith(brand)), None)
         if not c:
@@ -94,7 +94,8 @@ def rows(key, path):
                  'dept': 'UA', 'brand': 'RP (RealPrize)' if brand == 'RP' else 'LS (LoneStar)', 'creativeType': 'New Video Design',
                  'sizes': None, 'firstReady': d0.strftime('%Y-%m-%dT12:00:00+02:00'), 'link': '', 'hidden': False, 'thumb': ''}
             manual.append(c)
-        c['concepts'], c['totalFiles'] = len({x[0] for x in v}), len(v)
+        # one video = Sub Concept + Iteration: the video's name may sit in either column
+        c['concepts'], c['totalFiles'] = len({(x[0], x[2]) for x in v}), len(v)
     manual = [m for m in manual if not m.get('vendor') or (m['brand'][:2], m['vendor']) in groups]
     save(f'{key}-manual.json', manual)
     print(f'{key}: {len(lst["playables"])} playable rows, {sum(len(v) for v in groups.values())} vendor video rows, lastRow {lst["lastRow"]}')
