@@ -21,7 +21,7 @@ def add_rows(summary, rows, mm_yyyy):
                 t['types'].append(r[8])
         elif r[8] == 'Playables' and r[18][3:10] == mm_yyyy:
             summary['playables'].append([r[6], r[10], r[14], r[16], r[18]])
-        elif r[14].endswith('External') and r[8] == 'Video' and r[18][3:10] == mm_yyyy:
+        elif r[14].endswith('External') and r[8] == 'Video' and r[18][3:10] == mm_yyyy and r[1].strip() != "Don't use":
             summary['externalVideos'].append([r[6], r[10], r[11], r[14], r[18]])
 
 

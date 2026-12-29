@@ -23,7 +23,7 @@ join it with a tag) → banners → the rest. Social has no iterations. One card
 - **Creative type**: Asana's. UA "Tweak" tasks the list files as Video count as Video Iteration.
 - **Playables Ad** exist only in the list; month = Creation Date; one card per game (tools/playables.py).
 - **External videos without an Asana task** (Wider, Milkshake/Aurio…): one card per brand in `src/<key>-manual.json`,
-  concepts = number of videos, totalFiles = list rows.
+  concepts = number of videos, totalFiles = list rows. Rows marked "Don't use" (column B) are not counted, as on the board.
 - Departments: UA, CRM, Social, SEO, Influencers & Partnership, Creative Marketing; everything else → ASO / VIP / HR.
 
 ## Asana facts

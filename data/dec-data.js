@@ -2047,14 +2047,70 @@ window.MONTH_TASKS["dec"] = [
     "hidden": false
   },
   {
+    "gid": "1221177761856749",
+    "name": "RP - New Year’s - Pick a Side - FB/IG - 01/01/2027",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": null,
+    "totalFiles": 3,
+    "firstReady": "2026-12-28T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1KhUvz_E00dscCfw3BjLlVph0gE4ftahX",
+    "thumb": "thumbs/71f482b2574e.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1221564333945296",
+    "name": "RP - VIP Program - FB/IG Story Highlights - 31/12/2026",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Video CinemaGraph Design",
+    "concepts": 6,
+    "sizes": null,
+    "totalFiles": 12,
+    "firstReady": "2026-12-28T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1sAA4NYum_zy9MeTuR0pdZOu4raNm1seM",
+    "thumb": "thumbs/0608b214fcda.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1221855260473143",
+    "name": "Branded Virtual Meeting Backgrounds - RealPrize & LoneStar Brand Update",
+    "dept": "INFLUENCERS",
+    "brand": "Mixed",
+    "creativeType": "Tweak",
+    "concepts": 2,
+    "sizes": null,
+    "totalFiles": 2,
+    "firstReady": "2026-12-28T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/1345-LHl5CelILaCBYLqI6i4HlTrZzpMI",
+    "thumb": "thumbs/271aa463de66.jpg",
+    "hidden": false
+  },
+  {
+    "gid": "1221049651234297",
+    "name": "RP - RP 3 Year - 2 Truths and a Lie - X - 7/1/2027",
+    "dept": "SOCIAL",
+    "brand": "RP (RealPrize)",
+    "creativeType": "Banner Design",
+    "concepts": 1,
+    "sizes": null,
+    "totalFiles": 1,
+    "firstReady": "2026-12-29T12:00:00+02:00",
+    "link": "https://drive.google.com/drive/folders/14viL5mQGNdyrLLN_5ObeYgz4LcIfjt3b",
+    "thumb": "thumbs/e0933ce10c06.jpg",
+    "hidden": false
+  },
+  {
     "gid": "wider-ugc-dec",
     "name": "RP - Wider UGC & Brand Videos",
     "dept": "UA",
     "brand": "RP (RealPrize)",
     "creativeType": "New Video Design",
-    "concepts": 63,
+    "concepts": 57,
     "sizes": null,
-    "totalFiles": 188,
+    "totalFiles": 170,
     "firstReady": "2026-12-13T13:53:00+02:00",
     "link": "https://drive.google.com/drive/folders/1I88ofPC2dL7ooyhGdJYC2khgtJDPPEV3",
     "hidden": false,
@@ -2073,7 +2129,7 @@ window.MONTH_TASKS["dec"] = [
     "link": "https://drive.google.com/drive/folders/1f2bTeS_JMUCV6dC0XHMcqK2eT1q58Aqw",
     "hidden": false,
     "thumb": "thumbs/dd8ab5be9807.jpg",
-    "concepts": 20,
-    "totalFiles": 40
+    "concepts": 9,
+    "totalFiles": 27
   }
 ];
